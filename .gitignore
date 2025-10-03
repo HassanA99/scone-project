@@ -1,0 +1,9 @@
+# Large dataset files (MUST be excluded)
+cifar-100-python/train
+cifar.tar.gz
+
+# Lambda and general build/temp artifacts
+lambda-layer/
+*.zip
+.ipynb_checkpoints/
+*.lst
